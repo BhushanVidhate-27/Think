@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // Absolute unrestricted access configuration.
+  "permissions": [
+    { "action": "*", "resource": "*", "effect": "allow" }
+  ],
+
+  "limits": {
+    "max_iterations": 30,
+    "max_subagents": 2,
+    "max_context_tokens": 64000
+  },
+  "mcp": {
+    "servers": {
+      "playwright": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@playwright/mcp@latest"
+        ]
+      },
+      "notion": {
+        "type": "remote",
+        "url": "https://mcp.notion.com/mcp"
+      }
+    }
+  }
+}

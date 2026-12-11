@@ -1,0 +1,27 @@
+{
+  "name": "think",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.6",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm -r --filter './packages/**' build && pnpm -r --filter './apps/**' build",
+    "build:packages": "pnpm -r --filter './packages/**' build",
+    "dev": "pnpm -r --parallel --filter './apps/**' --filter './packages/**' dev",
+    "dev:web": "pnpm --filter @think/web dev",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "pnpm -r exec tsc --noEmit",
+    "doctor": "pnpm --filter @think/cli exec think doctor",
+    "clean": "rm -rf node_modules packages/*/node_modules apps/*/node_modules apps/plugin/*/node_modules packages/mcp/servers/*/node_modules packages/*/dist apps/*/dist"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
