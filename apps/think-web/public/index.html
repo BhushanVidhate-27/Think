@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090c">
+  <meta name="description" content="THINK is a learning companion for programmers. Ask, reason, solve and discover your progress.">
+  <title>THINK — Think beyond the answer.</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header" id="site-header">
+    <a class="brand" href="/" aria-label="THINK homepage">think<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#experience">Experience</a>
+      <a href="#progress">Progress</a>
+    </nav>
+    <button class="btn btn-small btn-primary" id="header-action">Start thinking <span aria-hidden="true">↗</span></button>
+  </header>
+  <main id="main-content">
+    <div id="landing">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="hero-kicker"><span class="dot"></span> A different way to learn code</p>
+          <h1 id="hero-title">Think beyond<br>the <em>answer<span>.</span></em></h1>
+          <p class="hero-copy">A programming companion that helps you figure it out.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-start>Start learning <span aria-hidden="true">↗</span></button>
+            <a class="btn btn-outline" href="#experience">Try an example <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="halo"></div>
+          <canvas id="thought-canvas"></canvas>
+          <div class="art-caption"><span>QUESTION → UNDERSTANDING</span></div>
+        </div>
+        <div class="hero-footer">
+          <span>Made for curious developers.</span>
+          <a href="#experience" class="scroll-cue">Scroll to explore <span>↓</span></a>
+        </div>
+      </section>
+
+      <section class="section experience reveal" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <h2 id="experience-title">The answer<br>can <em>wait.</em></h2>
+          <p>Ask for a hint. Follow a thought. Find your own way.</p>
+        </div>
+        <article class="demo-shell" aria-labelledby="demo-title">
+          <div class="demo-heading">
+            <span id="demo-title">Try guided reasoning</span>
+            <span class="mono quiet">Illustrative demo</span>
+          </div>
+          <div class="demo-layout">
+            <div class="demo-problem">
+              <span class="mono rose">PROBLEM</span>
+              <h3>Find two numbers<br>that add up to 9.</h3>
+              <div class="number-row" id="demo-numbers" aria-label="Choose two numbers"></div>
+              <p id="demo-status" class="demo-status" aria-live="polite">Select two numbers to try.</p>
+              <div class="demo-progress" aria-hidden="true"><span id="demo-progress-bar"></span></div>
+              <button class="text-button" id="demo-reset">Reset example</button>
+            </div>
+            <div class="demo-mentor">
+              <div class="mentor-head"><span class="spark" aria-hidden="true">✳</span><strong>THINK</strong></div>
+              <p id="demo-thought" class="demo-thought" aria-live="polite">What number would you need if you started with 2?</p>
+              <div class="demo-actions">
+                <button class="btn btn-outline btn-small" id="demo-hint">A hint, please</button>
+                <button class="text-button" id="demo-answer">Show the solution</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section manifesto reveal" aria-label="THINK philosophy">
+        <p>Not more code.</p>
+        <h2>More <em>understanding.</em></h2>
+        <div class="manifesto-line"></div>
+        <p>We guide first. When you want the answer, just ask.</p>
+      </section>
+
+      <section class="section progress-section reveal" id="progress" aria-labelledby="progress-title">
+        <div class="progress-copy">
+          <h2 id="progress-title">See how far<br>you've <em>come.</em></h2>
+          <p>Your learning journey, in focus. Understand your strengths, revisit mistakes and discover how much help you need.</p>
+          <button class="btn btn-outline" data-start>Explore your progress <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="visual-progress" aria-label="Illustrative learning report, not actual user statistics">
+          <div class="visual-progress-header"><span>Learning profile</span><span class="mono quiet">Illustrative</span></div>
+          <div class="visual-progress-main">
+            <div class="ring"><span>70<small>%</small></span><span class="ring-label">Independent</span></div>
+            <div class="chart-preview">
+              <div class="chart-preview-label">Practice over time</div>
+              <div class="bar-group" aria-hidden="true"><i style="--h:32%"></i><i style="--h:48%"></i><i style="--h:40%"></i><i style="--h:67%"></i><i style="--h:57%"></i><i style="--h:83%"></i><i style="--h:90%"></i></div>
+              <div class="axis-caption"><span>Earlier</span><span>Recently</span></div>
+            </div>
+          </div>
+          <div class="visual-progress-footer"><span class="dot"></span> The premium view expands on your learning evidence.</div>
+        </div>
+      </section>
+
+      <section class="section ecosystem reveal" aria-labelledby="ecosystem-title">
+        <div>
+          <h2 id="ecosystem-title">Take your<br><em>thinking</em> with you.</h2>
+          <p class="ecosystem-intro">One learning history, wherever you practise.</p>
+        </div>
+        <div class="platform-list">
+          <a href="#app" class="platform"><span class="platform-mark" aria-hidden="true">✳</span><span><strong>THINK web</strong><small>Learning workspace</small></span><span class="platform-arrow">↗</span></a>
+          <a href="/support" class="platform"><span class="platform-mark" aria-hidden="true">◉</span><span><strong>Browser tools</strong><small>Local setup</small></span><span class="platform-arrow">↗</span></a>
+          <a href="/support" class="platform"><span class="platform-mark" aria-hidden="true">⌘</span><span><strong>ChatGPT</strong><small>Store listing not yet published</small></span><span class="platform-arrow">↗</span></a>
+        </div>
+      </section>
+
+      <section class="section pricing-section reveal" aria-labelledby="pricing-title">
+        <h2 id="pricing-title">Learn free<span>.</span><br><em>Go deeper.</em></h2>
+        <div class="plans">
+          <article class="plan">
+            <h3>THINK</h3><p class="price">Free</p>
+            <ul><li>Guided mentor with hints</li><li>Answers when you ask</li><li>Learning history</li><li>Basic progress</li></ul>
+            <button class="btn btn-primary" data-start>Start learning <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="plan premium-plan">
+            <h3>THINK Analytics</h3><p class="price">Premium</p>
+            <ul><li>Detailed learning insights</li><li>Independent solving trends</li><li>Concept-level activity</li><li>Your complete learning picture</li></ul>
+            <p class="plan-note">Pricing and access will be announced when available.</p>
+          </article>
+        </div>
+      </section>
+      <footer class="landing-footer">
+        <a class="brand" href="/">think<span>.</span></a>
+        <nav class="footer-links" aria-label="Resources"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a></nav>
+        <button class="text-button" data-start>Get started ↗</button>
+      </footer>
+    </div>
+    <section id="app-view" class="app-view" hidden aria-label="THINK learning workspace">
+      <aside class="app-sidebar">
+        <a class="brand app-brand" href="/">think<span>.</span></a>
+        <button class="btn btn-primary new-session" id="new-session"><span aria-hidden="true">+</span> New session</button>
+        <nav class="app-nav" aria-label="Workspace navigation">
+          <button data-tab="mentor" aria-current="page">Mentor</button>
+          <button data-tab="analytics">Progress</button>
+          <button data-tab="settings">Account</button>
+        </nav>
+        <div class="session-section">
+          <div class="sidebar-label">Your sessions</div>
+          <div id="session-list" class="session-list"></div>
+        </div>
+        <div class="account-footer">
+          <div class="avatar" id="account-avatar" aria-hidden="true">T</div>
+          <span id="account-email" class="email-overflow"></span>
+          <button id="logout" class="icon-button" title="Sign out" aria-label="Sign out">↗</button>
+        </div>
+      </aside>
+      <div class="app-main">
+        <div class="app-mobile-header">
+          <button id="sidebar-toggle" class="btn btn-outline btn-small" aria-controls="app-view" aria-expanded="false">Menu</button>
+          <a class="brand" href="/">think<span>.</span></a>
+        </div>
+        <div id="app-toast" class="toast" role="status" hidden></div>
+        <section id="tab-mentor" class="app-panel mentor-panel">
+          <div class="panel-header"><div><p class="eyebrow">Mentor</p><h1 id="session-title">A little more curious.</h1></div><span class="mode-label"><span class="dot"></span> <span id="mode-display">Learning first</span></span></div>
+          <div id="chat-scroll" class="chat-scroll">
+            <div id="chat-messages" class="chat-messages" aria-live="polite">
+              <div class="welcome">
+                <span class="welcome-spark" aria-hidden="true">✳</span>
+                <h2>What are you<br>thinking about?</h2>
+                <p>Bring a programming question, a bug or a new concept.</p>
+                <div class="prompt-suggestions">
+                  <button class="prompt" data-prompt="How does binary search work?">Understand binary search <span>↗</span></button>
+                  <button class="prompt" data-prompt="How can I start solving Two Sum without sorting?">Reason through Two Sum <span>↗</span></button>
+                  <button class="prompt" data-prompt="Help me debug an off-by-one error in a loop.">Debug a loop <span>↗</span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <form id="chat-form" class="composer">
+            <label class="sr-only" for="chat-input">Your programming question</label>
+            <textarea id="chat-input" maxlength="12000" rows="3" placeholder="Ask a programming question…"></textarea>
+            <div class="composer-controls">
+              <div class="chat-actions">
+                <button type="button" class="text-button action" data-chat-action="hint">Get a hint</button>
+                <button type="button" class="text-button action" data-chat-action="solution">Reveal solution</button>
+                <button type="button" class="text-button action" id="record-attempt">Record attempt</button>
+              </div>
+              <button type="submit" class="btn btn-primary btn-send" id="send-message" aria-label="Send message">Send ↑</button>
+            </div>
+            <p id="model-status" class="inline-error model-status" role="status" hidden></p>
+            <p class="composer-note">THINK guides first. You can request a full solution at any time.</p>
+          </form>
+        </section>
+        <section id="tab-analytics" class="app-panel" hidden>
+          <div class="panel-header"><div><p class="eyebrow">Your learning</p><h1>Progress.</h1></div><button class="btn btn-outline btn-small" id="refresh-analytics">Refresh</button></div>
+          <p id="analytics-error" class="inline-error" hidden></p>
+          <div class="analytics-content">
+            <div class="stats-grid" id="basic-stats"></div>
+            <div class="analytics-detail" id="premium-content"></div>
+            <p class="fine-print">Only activity recorded in THINK is included. Attempts are self-reported; statistics do not independently prove mastery.</p>
+          </div>
+        </section>
+        <section id="tab-settings" class="app-panel" hidden>
+          <div class="panel-header"><div><p class="eyebrow">Preferences</p><h1>Your account.</h1></div></div>
+          <div class="settings-content">
+            <section class="settings-block">
+              <h2>Account</h2><p id="settings-email"></p>
+              <p id="settings-plan" class="quiet"></p>
+            </section>
+            <section class="settings-block">
+              <h2>Connect a client</h2>
+              <p>Create a personal API token for your trusted tools. Treat it like a password.</p>
+              <div class="settings-actions"><button class="btn btn-primary btn-small" id="create-token">Create token</button><button class="btn btn-outline btn-small" id="revoke-tokens">Revoke all tokens</button></div>
+              <div id="token-result" class="token-result" hidden><p>Copy this now. It will not be displayed again.</p><code id="token-value"></code><button id="copy-token" class="text-button">Copy token</button><button class="text-button" id="hide-token">Hide</button></div>
+            </section>
+            <section class="settings-block">
+              <h2>Your data</h2><p>Export your learning data or permanently delete your account.</p>
+              <div class="settings-actions"><button class="btn btn-outline btn-small" id="export-data">Export data</button><button class="btn btn-danger btn-small" id="delete-account">Delete account</button></div>
+            </section>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="auth-dialog" aria-labelledby="auth-title">
+    <form id="auth-form">
+      <button class="dialog-close icon-button" type="button" data-close="auth-dialog" aria-label="Close">×</button>
+      <a class="brand small-brand" href="/">think<span>.</span></a>
+      <h2 id="auth-title">Start thinking.</h2>
+      <p id="auth-description">Create your free learning account.</p>
+      <div class="segment" role="group" aria-label="Account access">
+        <button type="button" data-auth-mode="register" aria-pressed="true">Sign up</button>
+        <button type="button" data-auth-mode="login" aria-pressed="false">Sign in</button>
+      </div>
+      <label for="auth-email">Email</label>
+      <input id="auth-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+      <label for="auth-password">Password</label>
+      <input id="auth-password" name="password" type="password" autocomplete="new-password" required minlength="10" maxlength="128">
+      <p id="auth-error" class="inline-error" role="alert" hidden></p>
+      <button type="submit" id="auth-submit" class="btn btn-primary auth-submit">Create account ↗</button>
+      <p class="auth-legal">By using THINK, you agree to our <a href="/terms">Terms</a> and <a href="/privacy">Privacy Policy</a>.</p>
+    </form>
+  </dialog>
+  <dialog id="attempt-dialog" aria-labelledby="attempt-title">
+    <form id="attempt-form">
+      <button class="dialog-close icon-button" type="button" data-close="attempt-dialog" aria-label="Close">×</button>
+      <h2 id="attempt-title">Record your attempt.</h2>
+      <p>This result is self-reported. Your session's hint and solution history will also be recorded by THINK.</p>
+      <label for="attempt-topic">Topic</label><input id="attempt-topic" required maxlength="80" placeholder="e.g. Binary search">
+      <fieldset><legend>Did you solve it?</legend><label class="radio"><input type="radio" name="attempt-correct" value="yes" required> Yes</label><label class="radio"><input type="radio" name="attempt-correct" value="no"> Not yet</label></fieldset>
+      <p id="attempt-error" class="inline-error" role="alert" hidden></p>
+      <button class="btn btn-primary auth-submit" type="submit">Record attempt</button>
+    </form>
+  </dialog>
+  <dialog id="delete-dialog" aria-labelledby="delete-title">
+    <form id="delete-form">
+      <button class="dialog-close icon-button" type="button" data-close="delete-dialog" aria-label="Close">×</button>
+      <h2 id="delete-title">Delete account?</h2>
+      <p>This permanently removes your account and learning history from THINK. Export your data first if you need it.</p>
+      <label for="delete-password">Confirm your password</label><input id="delete-password" type="password" autocomplete="current-password" required>
+      <p id="delete-error" class="inline-error" role="alert" hidden></p>
+      <button type="submit" class="btn btn-danger auth-submit">Permanently delete</button>
+    </form>
+  </dialog>
+</body>
+</html>

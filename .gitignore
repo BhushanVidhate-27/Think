@@ -9,3 +9,11 @@ dist/
 coverage/
 .vscode-test/
 apps/plugin/vscode/out/
+# Local learning app state and packaged release output
+data/
+registry-data/
+dist/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.vsix
