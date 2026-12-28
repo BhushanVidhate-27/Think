@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light dark;
+  --bg: var(--vscode-editor-background);
+  --fg: var(--vscode-editor-foreground);
+  --panel: var(--vscode-editorWidget-background);
+  --border: var(--vscode-widget-border, var(--vscode-input-border, #777983));
+  --muted: var(--vscode-descriptionForeground);
+  --input: var(--vscode-input-background);
+  --rose: #f43f5e;
+  --text-on-rose: #08090c;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font: 14px/1.5 var(--vscode-font-family, system-ui); }
+header { display: flex; align-items: center; gap: 8px; padding: 14px 16px; border-bottom: 1px solid var(--border); }
+.brand { letter-spacing: -.08em; font-size: 24px; line-height: 1; margin-right: auto; }
+.brand span, article strong { color: var(--rose); }
+#account { font-size: 11px; max-width: 45%; overflow-wrap: anywhere; color: var(--muted); }
+main { padding: 16px; }
+h1 { font-size: 28px; letter-spacing: -.05em; line-height: 1.1; margin: 8px 0; }
+p { color: var(--muted); }
+button, select, textarea {
+  color: var(--vscode-input-foreground, var(--fg)); font: inherit;
+  background: var(--input); border-radius: 8px; border: 1px solid var(--border); padding: 8px 10px;
+}
+button { cursor: pointer; background: var(--panel); color: var(--fg); }
+button:disabled, textarea:disabled, select:disabled { opacity: .55; cursor: not-allowed; }
+button:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--vscode-focusBorder, #f43f5e); outline-offset: 2px; }
+button.primary { background: var(--rose); border-color: var(--rose); color: var(--text-on-rose); font-weight: 700; }
+.line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.line select { flex: 1; min-width: 80px; }
+textarea { display: block; width: 100%; margin: 5px 0 8px; resize: vertical; font-family: var(--vscode-editor-font-family, monospace); }
+.actions button.primary { flex: 1; }
+#chat { min-height: 100px; max-height: 45vh; overflow: auto; margin: 12px 0; border: 1px solid var(--border); padding: 10px; border-radius: 11px; }
+article { background: var(--panel); padding: 9px 11px; border-radius: 9px; margin-bottom: 7px; border-left: 2px solid var(--rose); }
+article[data-role="user"] { border-color: var(--border); }
+article[data-role="user"] strong { color: var(--muted); }
+article pre { margin: 6px 0 0; font: 13px/1.5 var(--vscode-editor-font-family, monospace); white-space: pre-wrap; overflow-wrap: anywhere; }
+.tiny, #status { font-size: 11px; color: var(--muted); }
+#status { color: var(--fg); min-height: 18px; }
+.textButton { text-decoration: underline; background: transparent; border: none; padding-left: 0; }

@@ -11,12 +11,14 @@
     "build": "pnpm -r --filter './packages/**' build && pnpm -r --filter './apps/**' build",
     "build:packages": "pnpm -r --filter './packages/**' build",
     "dev": "pnpm -r --parallel --filter './apps/**' --filter './packages/**' dev",
-    "dev:web": "pnpm --filter @think/web dev",
-    "test": "vitest run",
+    "dev:web": "node --env-file-if-exists=.env apps/think-web/src/index.mjs",
+    "test": "vitest run && pnpm test:mvp",
     "test:watch": "vitest",
-    "typecheck": "pnpm -r exec tsc --noEmit",
-    "doctor": "pnpm --filter @think/cli exec think doctor",
-    "clean": "rm -rf node_modules packages/*/node_modules apps/*/node_modules apps/plugin/*/node_modules packages/mcp/servers/*/node_modules packages/*/dist apps/*/dist"
+    "typecheck": "pnpm -r --filter './packages/**' exec tsc --noEmit",
+    "doctor": "node --env-file-if-exists=.env scripts/doctor.mjs",
+    "clean": "rm -rf node_modules packages/*/node_modules apps/*/node_modules apps/plugin/*/node_modules packages/mcp/servers/*/node_modules packages/*/dist apps/*/dist",
+    "test:mvp": "node --test apps/think-web/test/*.test.mjs apps/plugin/chrome/*.test.mjs apps/plugin/vscode/*.test.mjs apps/plugin/vscode/*.test.cjs apps/plugin/mentor-cli/*.test.mjs",
+    "package:chatgpt": "python3 scripts/package-chatgpt-plugin.py"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",

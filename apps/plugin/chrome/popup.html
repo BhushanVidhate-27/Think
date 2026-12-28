@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THINK mentor</title>
+  <link href="popup.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="brand">think<span>.</span></div>
+    <div id="account" class="muted"></div>
+    <button type="button" id="disconnect" class="text-button" hidden>Disconnect</button>
+  </header>
+  <main>
+    <section id="connect-panel">
+      <h1>Think beyond the answer.</h1>
+      <p class="muted">Connect your THINK account to keep your learning sessions in sync.</p>
+      <form id="connect">
+        <label for="origin">Server URL</label>
+        <input id="origin" type="url" autocomplete="off" required value="http://localhost:8787">
+        <label for="token">Personal access token</label>
+        <input id="token" type="password" autocomplete="off" required placeholder="Paste your THINK token">
+        <button class="primary" type="submit">Connect</button>
+      </form>
+      <p class="muted tiny">Create a token in your THINK account settings. You grant access to the server you choose; this extension does not read your tabs or browsing history.</p>
+    </section>
+    <section id="mentor" hidden>
+      <div class="row">
+        <label for="session" class="sr-only">Learning session</label>
+        <select id="session"><option value="">Choose a session</option></select>
+        <button type="button" id="new" title="Start a new learning session">New</button>
+      </div>
+      <div id="chat" class="chat" role="log" aria-label="Learning conversation" aria-live="polite"></div>
+      <p class="tiny muted" id="mode"></p>
+      <form id="compose">
+        <label for="text" class="sr-only">Programming question</label>
+        <textarea id="text" rows="3" maxlength="8000" placeholder="Ask a programming question or share your own attempt."></textarea>
+        <div class="row actions">
+          <button type="submit" class="primary">Ask THINK</button>
+          <button type="button" id="hint">Hint</button>
+          <button type="button" id="solution">Full answer</button>
+        </div>
+      </form>
+      <a id="dashboard" href="#" target="_blank" rel="noopener noreferrer">Open your THINK dashboard ↗</a>
+      <p class="muted tiny">Only messages you submit are sent to your connected THINK server.</p>
+    </section>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </main>
+  <script type="module" src="popup.mjs"></script>
+</body>
+</html>

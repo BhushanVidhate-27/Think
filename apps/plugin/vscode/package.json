@@ -1,0 +1,55 @@
+{
+  "name": "think-mentor",
+  "displayName": "THINK \u2014 Programming Mentor",
+  "description": "Guided programming help, progressive hints, and answers when requested.",
+  "version": "0.1.0",
+  "publisher": "think",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "vscode": "^1.89.0"
+  },
+  "categories": [
+    "Education",
+    "Other"
+  ],
+  "main": "./extension.cjs",
+  "activationEvents": [
+    "onCommand:think.connect",
+    "onCommand:think.openMentor",
+    "onCommand:think.askSelection",
+    "onCommand:think.disconnect"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "think.connect",
+        "title": "THINK: Connect account"
+      },
+      {
+        "command": "think.openMentor",
+        "title": "THINK: Open mentor"
+      },
+      {
+        "command": "think.askSelection",
+        "title": "THINK: Ask about selected code"
+      },
+      {
+        "command": "think.disconnect",
+        "title": "THINK: Disconnect"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "think.askSelection",
+          "when": "editorHasSelection",
+          "group": "navigation@90"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test api.test.mjs extension.test.cjs"
+  }
+}
