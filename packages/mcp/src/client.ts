@@ -58,7 +58,6 @@ export class McpClient {
       | { kind: 'stdio'; proc: ChildProcessWithoutNullStreams }
       | { kind: 'http'; url: string; headers: Record<string, string>; timeoutMs: number },
     private readonly timeoutMs: number,
-    private readonly clientInfo: ClientInfo,
   ) {}
 
   static async connectStdio(
@@ -69,11 +68,11 @@ export class McpClient {
 
     const proc = spawn(opts.command, opts.args ?? [], {
       cwd: opts.cwd,
-      env: { ...process.env, ...(opts.env ?? {}) },
+      env: { ...process.env, ...opts.env },
       stdio: ['pipe', 'pipe', 'pipe'],
     }) as ChildProcessWithoutNullStreams;
 
-    const client = new McpClient({ kind: 'stdio', proc }, timeoutMs, clientInfo);
+    const client = new McpClient({ kind: 'stdio', proc }, timeoutMs);
 
     let buffer = '';
     proc.stdout.setEncoding('utf8');
@@ -114,7 +113,6 @@ export class McpClient {
     const client = new McpClient(
       { kind: 'http', url: opts.url, headers: opts.headers ?? {}, timeoutMs },
       timeoutMs,
-      clientInfo,
     );
 
     const init = (await client.request('initialize', {

@@ -6,6 +6,7 @@ import { errors, type SkillFrontmatter } from '@think/core';
  * time rather than letting it disappear from the menu later.
  */
 const FORBIDDEN_NAME_PATTERNS: Array<{ test: (s: string) => boolean; reason: string }> = [
+  // oxlint-disable-next-line no-control-regex -- reject control characters in skill names
   { test: (s) => /[\u0000-\u001F\u007F]/.test(s), reason: 'contains a control character' },
   { test: (s) => /[\u200B-\u200D\uFEFF]/.test(s), reason: 'contains a zero-width character' },
   {

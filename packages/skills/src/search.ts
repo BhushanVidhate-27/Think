@@ -55,8 +55,8 @@ function editDistance(a: string, b: string): number {
   if (a === b) return 0;
   if (Math.abs(a.length - b.length) > 2) return 99;
 
-  const prev = new Array<number>(b.length + 1);
-  const curr = new Array<number>(b.length + 1);
+  const prev = Array.from<number>({ length: b.length + 1 });
+  const curr = Array.from<number>({ length: b.length + 1 });
   for (let j = 0; j <= b.length; j++) prev[j] = j;
 
   for (let i = 1; i <= a.length; i++) {
