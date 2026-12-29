@@ -17,7 +17,7 @@ export class JsonStore implements Storage {
   private readonly skillsPath: string;
   private readonly mcpsPath: string;
 
-  constructor(private readonly dataDir: string) {
+  constructor(dataDir: string) {
     this.skillsPath = join(dataDir, 'skills.json');
     this.mcpsPath = join(dataDir, 'mcps.json');
   }

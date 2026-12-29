@@ -1,6 +1,6 @@
 import { mkdir, cp, readdir, rm, stat, access } from 'node:fs/promises';
 import { join, basename } from 'node:path';
-import { errors, type SkillRecord } from '@think/core';
+import { errors } from '@think/core';
 import { loadSkill } from './indexer.js';
 import { validateFrontmatter } from './validator.js';
 
