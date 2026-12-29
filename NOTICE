@@ -1,0 +1,8 @@
+THINK • preliminary attribution inventory
+
+This file grants no license. The host adapters depend on separately installed libraries.
+@iarna/toml — ISC, copyright 2016 Rebecca Turner
+jsonc-parser — MIT, copyright Microsoft
+
+When redistributing these dependencies, include their complete original notices and licenses.
+Contributor Covenant 2.1 is adapted under CC BY 4.0. See CODE_OF_CONDUCT.md for credits and links.
