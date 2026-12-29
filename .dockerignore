@@ -1,0 +1,17 @@
+**
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!tsconfig.base.json
+!vitest.config.ts
+!packages/
+!packages/*/
+!packages/*/package.json
+!packages/*/tsconfig.json
+!packages/*/src/**
+!packages/*/__tests__/**
+!packages/skills/bundled/**
+**/.env*
+**/*.key
+**/*.pem
+**/*.db
