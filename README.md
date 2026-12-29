@@ -37,3 +37,7 @@ Configuration comes from the process environment. See [.env.example](.env.exampl
 ## Release status
 
 Pre-release. Apache 2.0 is proposed pending owner approval and rights review. This proposal grants no license. Please keep credentials and real learner data out of issues and contributions.
+
+## Project guides
+
+[Architecture and storage](docs/ARCHITECTURE.md) · [First contribution](docs/FIRST_CONTRIBUTION.md) · [Contribution workflow](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Roadmap](ROADMAP.md) · [Release checklist](OPEN_SOURCE_READINESS.md) · [Proposed terms](docs/LICENSING.md)
